@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-11-29 独立开发者情报：Gmail 域名发信停止前的最后一个月，PocketBase 离开 GitHub</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>2026-11-29 独立开发者情报：Gmail 域名发信停止前的最后一个月，PocketBase 离开 GitHub</h1><div class="date">2026-11-29 周日</div><div class="one-liner">今天最该动手的两件事：把以自有域名通过 Gmail 发信的链路迁走，给所有依赖 GitHub 分发的组件准备备用下载路径；同时看看 GitHub 如何把数千条 AI 告警整理成 99 条可交付报告。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>GitHub 把数千条 AI 告警整理成 99 条已核实报告，维护者已修复一半以上</h3><p>GitHub 与微软的 Codename MDASH 试点，把数千条原始 AI 发现整理成 99 条经过检查、附建议修复的私有报告，覆盖六个广泛使用的开源项目；维护者已修复其中一半以上。</p><div class="meta"><b>对你的价值</b>：这是 AI 工具最现实的定价模板：客户不会为“扫描出多少问题”付钱，只会为“已核实、能直接动手”的结果付钱。检查你现在卖的是告警还是交付物：如果是前者，可以按“已确认问题数 + 修复补丁”重构套餐，把误报成本从客户身上移回自己身上。</div><div class="src">来源：https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</div></div><h2>工具与栈</h2><div class="item"><h3>PocketBase 宣布搬离 GitHub</h3><p>这个常被独立开发者用作后端和鉴权服务的开源项目，在 GitHub issue #7872 中宣布离开 GitHub，该帖在 HN 上有 64 分、29 条评论。</p><div class="meta"><b>对你的价值</b>：有两件事可以立刻做：一，把所有把 GitHub 当唯一分发渠道的依赖（release 二进制、docker 拉取、CI 触发、go get）列出来，做一次可用性核查；二，在自己的项目中，至少在一个非 GitHub 的地方保留可下载的 release 和镜像，不要让平台政策决定你的发布日。</div><div class="src">来源：https://github.com/pocketbase/pocketbase/issues/7872</div></div><h2>增长与渠道</h2><div class="item"><h3>一篇“某功能要下线了”的博客在 HN 拿到 206 分</h3><p>Gmail “Send as” 将于 2027 年 1 月结束的消息，由 emailfa.st 的一篇博客发布后在 HN 首页获得 206 分、150 条评论。</p><div class="meta"><b>对你的价值</b>：这是低成本获客的典型机会窗口：平台弃用、涨价或修改政策时，搜索“替代方案”的人会突然变多，而官方文档通常写得最差。可以给自己定个规矩：每周扫一次你依赖平台的 changelog，48 小时内发布“迁移指南，并说明你的产品如何接入”，这类文章的转化远高于常规功能更新。</div><div class="src">来源：https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</div></div><h2>踩坑与风险</h2><div class="item"><h3>Gmail “Send as” 将在 2027 年 1 月结束</h3><p>HN 首页消息：Gmail 的 “Send as” 功能将于 2027 年 1 月结束，讨论集中在用 Cloudflare Email Routing 等方案替代；该帖获得 206 分、150 条评论。</p><div class="meta"><b>对你的价值</b>：立刻检查：你的注册验证、找回密码、收据、冷邮件，有多少是通过“用 Gmail 以自有域名发信”这条路径发送的？如果是，现在就选一个正规的发信服务（独立 SMTP/API），把 SPF、DKIM、DMARC 配置好，并用测试邮件确认邮件进入收件箱而非垃圾箱。不要等到 1 月再动手，那时迁移的人最多，支持最慢。</div><div class="src">来源：https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</div></div><div class="actions"><h2>今天就能做</h2><ul><li>今天列出所有通过 Gmail “Send as” 以自有域名发信的场景（注册验证、找回密码、收据、冷邮件），并把迁移的时间节点排进 12 月：更换为独立 SMTP/API 服务，配好 SPF、DKIM、DMARC，用真实邮箱测试进入收件箱。</li><li>给自己的依赖清单做一次“非 GitHub 可用性”核查：PocketBase 这类已宣布搬离 GitHub 的项目，以及你自己发布的二进制或镜像，确认至少存在一个非 GitHub 的下载路径，并写进 README。</li><li>把产品文案里的“AI 自动帮你搞定”换成可核实的交付物描述：已确认的问题数、附带的修复、公开的数据来源；参考 MDASH 的 99 条已验证报告和 Venndetta 的逐题来源标注。</li><li>在本地运行模型前，固定一套流程：只从原始作者页下载权重、校验哈希、首次加载断网，绝不为加载模型执行来源不明的安装脚本。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
