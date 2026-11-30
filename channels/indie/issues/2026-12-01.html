@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-01｜30 分钟克隆一个 SaaS，护城河不在代码里</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-01｜30 分钟克隆一个 SaaS，护城河不在代码里</h1><div class="date">2026-12-01 周二</div><div class="one-liner">AI 把复刻成本压到半小时，估值 6 亿美元的 vibe-coding 平台开始为「SaaS 末日」做准备；今天最值得借鉴的两件事：用 Git 仓库替掉工时追踪 SaaS，别让写代码的那个模型给自己打分。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>30 分钟克隆一个 SaaS：代码不再是壁垒</h3><p>HN 上 11 月 27 日的文章《I cloned a SaaS in 30 minutes. Here&#x27;s what that means》，用一次快速复刻把这件事摆到台面上：功能层的东西在 AI 辅助下几十分钟就能搭出来，文章讨论的是这对做 SaaS 生意意味着什么（该帖 4 分、1 条评论）。</p><div class="meta"><b>对你的价值</b>：如果你产品的卖点只是「把某个流程做得更好用」，对手也能在半小时内做出 80 分的版本。要么把壁垒挪到数据、分发、集成深度和服务上，要么承认这是门赚快钱的生意，别按十年期投入人力去养它。</div><div class="src">来源：Hacker News，travisstreet.com/i-cloned-a-saas-in-30-minutes/</div></div><h2>工具与栈</h2><div class="item"><h3>把工时追踪 SaaS 换成 Git 仓库：clockoli</h3><p>Show HN 项目 clockoli：免费开源、不限席位、无后端，时间记录存在你自己的私有 GitHub 仓库里；支持跟踪任意 URL、离线可用、后台同步并保留 Git 历史，还有团队报表、CSV 导出、历史时薪和多币种。作者直接算了账：其中一些功能，10 人团队在 Clockify 上大约 $1,000/年，在 Toggl Track 上大约 $2,000/年。</p><div class="meta"><b>对你的价值</b>：一人公司对「按席位收费」特别敏感。以后评估内部工具先问一句：数据能不能存在我已有的 GitHub 仓库或对象存储里？能的话成本就从订阅费变成几行脚本，而且永远不会因为对方涨价而被迫迁移。</div><div class="src">来源：Hacker News Show HN，github.com/clockoli/clockoli</div></div><h2>增长与渠道</h2><div class="item"><h3>被低估的数字资产：社区</h3><p>tapdust.com 的文章《Communities and SaaS: An overlooked digital asset》把社区当成 SaaS 的一项资产来讨论，并追问它为什么长期被忽略（HN 1 分）。主题对独立开发者尤其相关，因为没有广告预算时，社区是唯一能反复触达同一批人的渠道。</p><div class="meta"><b>对你的价值</b>：把群、Discord 或邮件列表当成产品的一部分来做，而不是发版前临时拉一个。判断标准很简单：你发新功能时，第一个想通知的是不是这批人？如果是，它就是资产；如果每次都要重新买流量，它就只是活动。</div><div class="src">来源：Hacker News，tapdust.com/resources/communities-vs-saas</div></div><h2>踩坑与风险</h2><div class="item"><h3>Lovable、Replit 的印度对手 Rocket 关停：融资轮被投资人取消</h3><p>TechCrunch 报道，曾获 Accel 和 Salesforce Ventures 投资的 Rocket（印度版 Lovable、Replit）正在关停。公司称投资人取消了原定融资轮，账上只剩几个月的跑道。</p><div class="meta"><b>对你的价值</b>：重点不是「AI 编程赛道不行」，而是靠融资叙事的同类产品一旦断粮，用户和团队会在几周内消失。如果你的业务逻辑挂在某个第三方平台上，先确认它的钱够不够再撑两年，再决定要不要把核心数据交出去。</div><div class="src">来源：TechCrunch，techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</div></div><div class="actions"><h2>今天就能做</h2><ul><li>花 30 分钟用 AI 复刻自己产品最核心的一个功能。如果真复刻得出来，本周就把差异化（数据、集成、服务承诺）写进落地页和定价页，而不是继续加功能。</li><li>列出所有按席位或按月付费的工具，标出「数据能放进自己仓库或已有开源替代」的项，本周先替换一项，比如工时追踪换 clockoli，开发环境换 Nexus。</li><li>给每个关键第三方依赖写一句「它挂 48 小时我怎么办」。写不出答案的，今天补一条数据导出或一条手动操作通道。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
