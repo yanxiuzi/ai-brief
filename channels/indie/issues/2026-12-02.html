@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-02：给 agent 开一扇门，给自己留一条退路</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-02：给 agent 开一扇门，给自己留一条退路</h1><div class="date">2026-12-02 周三</div><div class="one-liner">今天的主线是「入口在换人」：Steam 取消 Next Fest，itch.io 隔天接盘；网站的新访客变成了 AI agent；而你留下的每条用户数据，在破产清算那天都可能被摆上货架。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>Steam 取消 Next Fest，itch.io 隔天宣布 2 月底办未发行游戏节</h3><p>Valve 取消 2027 年 2 月的 Steam Next Fest 后仅一天，itch.io 宣布将在 2 月底为尚未发行的游戏举办节展。Steam Next Fest 长期以来是发行商与独立开发者重要的营销窗口，也是玩家试玩未上线作品的渠道。</p><div class="meta"><b>对你的价值</b>：如果原本打算押 2027 年 2 月的 Steam 窗口，现在得重排发布时间；itch.io 是目前明确接盘的曝光位，素材和报名要提前准备。更重要的是：别把整年的发布节奏绑在单一平台的一个活动上。</div><div class="src">来源：The Verge https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest</div></div><h2>工具与栈</h2><div class="item"><h3>Astral 发布 ty 1.0：极快的 Python 类型检查器与 language server</h3><p>ty 1.0 定位为速度极快的 Python 类型检查器和 language server，同时在 Lobsters 和 Hacker News 上榜。</p><div class="meta"><b>对你的价值</b>：类型检查常常是 CI 和编辑器里最慢的一环。先在一个真实小项目上跑一遍，拿实际耗时和现有工具对比，再决定是否替换；它同时是 language server，意味着编辑器里的体验也会一起变。</div><div class="src">来源：Lobsters https://astral.sh/blog/ty-1.0</div></div><h2>增长与渠道</h2><div class="item"><h3>returnmd：识别访问你网站的 AI agent，直接给它返回 markdown</h3><p>Product Hunt 上的新产品，能看到哪些 AI agent 访问了你的网站，并向它们提供 markdown 版本的内容。</p><div class="meta"><b>对你的价值</b>：流量入口正在从「人看网页」变成「agent 读网页」。如果你的文档和产品页只有重 JS 渲染的 HTML，agent 很可能读不到或读得很差。给站点加一条纯 markdown 或静态文本通道，是现在成本最低的「被 AI 引用」改造。</div><div class="src">来源：Product Hunt https://www.producthunt.com/products/returnmd</div></div><h2>踩坑与风险</h2><div class="item"><h3>估值曾超 10 亿美元的 Character.AI 破产，拟以 1000 万美元把用户数据卖给匿名买家</h3><p>42 位州检察长正试图阻止这笔交易，理由是被匿名买家拿到数据后，并不受该聊天机器人原有隐私政策的约束。</p><div class="meta"><b>对你的价值</b>：你收集的每一段用户对话都是资产，也可能是清算时被卖掉的负债。早期就做数据最小化、在条款里写清可转让与匿名化安排，成本远低于事后被 42 个州追着起诉。</div><div class="src">来源：TechCrunch https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</div></div><div class="actions"><h2>今天就能做</h2><ul><li>今天花半小时检查你的产品页和文档：能不能被抓取到纯 markdown 或静态 HTML 版本？给站点加一条给 agent 的读取通道，并自己用几个 AI 工具试读一遍。</li><li>把所有调用模型的功能列一份已知 prompt 注入样例清单，写成测试放进 CI；同一次顺手检查数据留存，能少存的字段先删掉，能匿名的先匿名。</li><li>重新排期 2027 年 2 月的发布节奏：Steam Next Fest 窗口已取消，itch.io 的 2 月底未发行游戏节是目前明确的替代位，同时把曝光计划拆到至少三个不互相依赖的渠道上。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
