@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-08：Linux 内核同日两个漏洞、Anything 关停 AI 建站、语音转写降到每小时 0.10 美元</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-08：Linux 内核同日两个漏洞、Anything 关停 AI 建站、语音转写降到每小时 0.10 美元</h1><div class="date">2026-12-08 周二</div><div class="one-liner">今天三件事值得花 10 分钟：把自建服务从共享内核风险里摘出来；检查你有没有把交付物押在会关停的平台上；用新的转写价格重算一遍语音类功能的毛利。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>Motn 2.0：在 Claude、ChatGPT 对话框里做视频广告，再到画布上剪</h3><p>Product Hunt 上线的新版本，自我描述是“在 Claude &amp; ChatGPT 里做视频广告，在画布上编辑”。产品页：producthunt.com/products/motn-ai。</p><div class="meta"><b>对你的价值</b>：典型的一人公司形态：不自建流量入口，把生成能力塞进用户已经在用的对话框里，省掉教育成本。代价是两头受制：上游是模型平台的接口与审核策略，下游是素材版权与客户品牌规范。先想清楚用户素材存在谁那里，再决定要不要接单。</div><div class="src">来源：https://www.producthunt.com/products/motn-ai</div></div><h2>工具与栈</h2><div class="item"><h3>微软开源 Freehand：agent 框架只留一段环境说明加一个 bash</h3><p>OSCHINA 报道，微软开源的 Freehand 是 agent harness，对照常规框架的长系统提示词、几十个预制工具、固定阈值遗忘策略，它只给一段纯描述性的运行环境说明和一个 bash，其余交给模型自己决定。</p><div class="meta"><b>对你的价值</b>：想自建 agent 的可以走这条减法路线：少维护几十个工具定义和阈值规则，迭代更快。但代价是行为不可预测、token 消耗不封顶。上线前必须加预算上限、命令白名单、完整审计日志，别让它在生产机上裸奔。</div><div class="src">来源：https://www.oschina.net/news/504114</div></div><h2>增长与渠道</h2><div class="item"><h3>Replit、Emergent 把 Google Ads 塞进 AI 编程平台帮用户买量</h3><p>TechCrunch 报道，Google 支持的 Emergent 和 Replit 将 Google Ads 集成进各自的 AI 编程平台，帮用户给做出来的产品拉客户，报道同时提示 spam 风险。</p><div class="meta"><b>对你的价值</b>：如果你的产品终点是“帮用户上线一个站或一个应用”，那“上线后怎么获客”是最自然的加购项，能把 ARPU 从订阅费抬到“订阅＋投放预算”。风险是低质量广告账户和垃圾投放会牵连平台账号，别把代开户当免费功能送。</div><div class="src">来源：https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</div></div><h2>踩坑与风险</h2><div class="item"><h3>Linux 内核同日两个坑：无特权用户可劫持 TCP 端口、21 年老漏洞可绕防火墙</h3><p>oss-security 邮件列表披露，自 4.11 起的内核允许无特权用户劫持 TCP 端口（社区编号 CVE-2026-143532，HN 297 分）；同日 Orca Security 披露一个存在 21 年的内核漏洞，可通过构造 IPv6 数据包绕过防火墙（HN 101 分）。</p><div class="meta"><b>对你的价值</b>：独立开发者大量用共享 VPS 和多租户容器，端口被劫持意味着同机他人可以冒充你的服务、截走本地流量。今天就查内核版本并升级；别在同一台机器上混跑自己的服务和不可信进程；内部服务加 TLS 和鉴权，别只靠 127.0.0.1 和防火墙规则。</div><div class="src">来源：https://www.openwall.com/lists/oss-security/2026/12/07/3</div></div><div class="actions"><h2>今天就能做</h2><ul><li>今天查一遍生产机和自建 VPS 的内核版本（uname -r），把 4.11 以上的机器补到最新稳定版；共享机器上的服务加 TLS 与鉴权，不要只靠本机回环地址。</li><li>列出你依赖的三个外部平台（AI 构建器、CI、模型路由），逐个确认三件事：能否导出源码、能否绑自有域名、数据能否整库搬走，写成一页退出预案。</li><li>用 MAI Transcribe 2.5 的 0.10 美元/小时重算语音类功能的成本与定价；若毛利低于七成，考虑提价或改用开放权重模型自托管，并同步准备一条不依赖 GitHub Actions 的手动发布脚本。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
