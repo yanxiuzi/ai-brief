@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-09 周三</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-09 周三</h1><div class="date">2026-12-09 周三</div><div class="one-liner">今天最值得一人公司关注的三件事：估值 1 亿美元的 vibe-coding 工具关停并让客户迁去 Replit；GitHub 用「自动选模型」把编码代理成本压到三分之一；Linux 内核爆出 CVSS 7.8 的 TCP 端口劫持漏洞，监听 0.0.0.0 的服务要赶紧检查。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>估值 1 亿美元的 Anything 关停 AI 应用生成器，让客户迁去 Replit</h3><p>TechCrunch 12 月 6 日报道：vibe-coding 创业公司 Anything 在达到 1 亿美元估值一年后，关停其 AI 应用构建产品，并建议自己的应用构建客户迁移到竞争对手 Replit。</p><div class="meta"><b>对你的价值</b>：这是「用 AI 生成应用」这条赛道最直接的警示：模型能力不是护城河，留存和付费才是。如果你在做同类工具，今天就把两个数字拉出来——30 天留存、付费转化率。另外，把「一键导出、随时可迁走」当成卖点写进定价页；用户不怕你小，怕被你锁死。</div><div class="src">来源：https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</div></div><h2>工具与栈</h2><div class="item"><h3>gh secure：两分钟把公开仓库的核心安全设置一次打开</h3><p>GitHub 推出 gh secure，一个免费的命令行扩展，一次性为公开仓库开启核心安全设置。</p><div class="meta"><b>对你的价值</b>：独立开发者最容易忽略的就是仓库级安全开关，等到被扫出依赖漏洞或误提交密钥才补。花两分钟在你所有公开仓库上跑一遍，成本几乎为零；如果你给别人交付代码，这一步还能直接写进交付清单，作为可信度的一部分。</div><div class="src">来源：https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</div></div><h2>增长与渠道</h2><div class="item"><h3>Bites 融资 600 万美元：让用户通过 ChatGPT 直接向餐厅下单</h3><p>Grubhub 联合创始人的 AI 原生点餐创业公司 Bites 完成 600 万美元融资。它让消费者通过自家 App 以及 ChatGPT 等 AI 助手直接连到餐厅下单，而不是依赖 DoorDash、Uber Eats 这类第三方市场。</p><div class="meta"><b>对你的价值</b>：关键词是「通过 AI 助手获客」。你的产品能不能被 ChatGPT 这类入口直接调用或推荐，正在成为一条新渠道，而且现在还没被挤满。具体做法：把服务做成可被 agent 调用的形态——清晰的 API、结构化的能力描述、可被引用的公开文档，比再做一个落地页更有效。</div><div class="src">来源：https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</div></div><h2>踩坑与风险</h2><div class="item"><h3>Linux 内核 TCP 端口劫持漏洞（CVE-2026-143532，CVSS 7.8）</h3><p>据 OSCHINA 报道，研究者 Juan Agustin Niccolini 于 12 月 7 日在 oss-security 邮件列表公开该漏洞：任何非特权用户、进程，或沙箱里的应用，都能接管另一个进程正在使用的 TCP 端口并收走其全部流量；CVSS 评分 7.8，属 High。素材提到的受影响条件是端口走 TCP、监听在 0.0.0.0，且未同时监听其他地址（原文此处表述被截断）。</p><div class="meta"><b>对你的价值</b>：独立开发者最常见的部署习惯就是把服务监听到 0.0.0.0，再跑在同一台多租户机器或容器里——正好落在这个漏洞的打击面上。今天就做两件事：升级内核补丁；把不必须对外暴露的服务改成监听 127.0.0.1 或内网地址，用反向代理收口。共享主机上跑客户代码的，优先级更高。</div><div class="src">来源：https://www.oschina.net/news/504142/linux-kernel-tcp-port-hijack</div></div><div class="actions"><h2>今天就能做</h2><ul><li>检查所有线上服务：把只给内部用的端口从 0.0.0.0 改为 127.0.0.1 或内网地址，并确认内核已修补 CVE-2026-143532。</li><li>给你所有的 AI 调用加一层「模型路由+降级」：简单任务走便宜模型，贵模型只留给关键路径，算一遍每付费用户的推理边际成本。</li><li>在定价页和产品里明确写清「数据可导出、可迁移」，并把第二条模型供应商接进来——平台条款和竞品关停都可能在一年内找上你。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
