@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-11</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-11</h1><div class="date">2026-12-11 周五</div><div class="one-liner">今天信息量最大的三条：围绕 Claude 订阅额度和 token 省钱的中间层工具集体上架 Product Hunt；Rocket Money 因取消订阅要用户走 15 屏被判 2750 万美元和解；GitLab 向所有实例推送了一次提示注入（prompt injection），在 HN 拿到 311 分。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>三个 Product Hunt 新品同时盯上「Claude 订阅额度」这门生意</h3><p>baton 的卖点是「一个 Claude 订阅用完后还能继续写代码」；Crew Chief 把 Claude Code 当作调度器，按任务挑最合适的模型；MiniMax Code 主打 token 效率的编码 harness 与桌面 agent。这三个产品都不涉及新模型，全都围绕模型用量做中间层。</p><div class="meta"><b>对你的价值</b>：用户愿意点开、愿意付费的具体痛点已经变成「按 token 省钱」和「额度调度」。一人公司做模型没有优势，但做用量计量、模型路由和额度续接这类轻量中间层，更容易先赚到第一笔收入；门槛很低，别把它当成长期护城河。</div><div class="src">来源：Product Hunt — https://www.producthunt.com/feed</div></div><h2>工具与栈</h2><div class="item"><h3>gh secure：两分钟把公共仓库的核心安全开关全打开</h3><p>GitHub 推出免费 CLI 扩展 gh secure，一次运行即可打开公共仓库的核心安全设置。</p><div class="meta"><b>对你的价值</b>：一人公司没有安全同事，仓库的默认设置就是你的实际安全策略。新仓库建好后第一条命令就跑它，比出了问题再补审计便宜得多。</div><div class="src">来源：The GitHub Blog — https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</div></div><h2>增长与渠道</h2><div class="item"><h3>Instinct 借 Google Messages 的 RCS 直接触达用户，不用装新 App</h3><p>Instinct 通过 Google 合作把 AI 助手接入 RCS，用户无需下载新应用即可对话。</p><div class="meta"><b>对你的价值</b>：系统级消息入口的获客成本远低于自有 App。做助手类产品时，先问「能不能依附在用户已有的消息、邮件或浏览器里」，再考虑要不要投人力做 App。</div><div class="src">来源：TechCrunch — https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</div></div><h2>踩坑与风险</h2><div class="item"><h3>GitLab 向每个实例推送了一次提示注入</h3><p>一篇题为「GitLab pushes a prompt injection to every instance」的帖子在 Hacker News 拿到 311 分、180 条评论，讨论的是 GitLab 推送到每个实例的内容构成了提示注入。</p><div class="meta"><b>对你的价值</b>：只要你的产品把第三方文本喂进模型，注入就是你的问题，不是平台的问题。立刻自查三件事：模型输出是否直接触发写操作、有没有权限边界、工具调用是否需要人工确认。</div><div class="src">来源：Hacker News — https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</div></div><div class="actions"><h2>今天就能做</h2><ul><li>今天就检查自家订阅的取消路径：能否在两屏内完成？把强制挽留弹窗删掉——Rocket Money 为此付了 2750 万美元。</li><li>新仓库初始化后立刻跑一次 gh secure；同时把产品里所有「读第三方文本再调工具」的环节加上人工确认或用例白名单，防止提示注入。</li><li>按难度给模型调用分层：简单回合走便宜模型、难题才上贵的，跑一周真实流量后对比账单和成功率，再决定要不要固化到代码里。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
