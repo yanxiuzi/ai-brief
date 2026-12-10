@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "独立开发者情报站 · 2026-12-11",
+    "one_liner": "今天信息量最大的三条：围绕 Claude 订阅额度和 token 省钱的中间层工具集体上架 Product Hunt；Rocket Money 因取消订阅要用户走 15 屏被判 2750 万美元和解；GitLab 向所有实例推送了一次提示注入（prompt injection），在 HN 拿到 311 分。"
+  },
+  {
     "date": "2026-12-10",
     "title": "独立开发者情报站 · 2026-12-10：编码成本降到三分之一，加州SaaS税要来了，还有一家百亿估值公司关停了产品",
     "one_liner": "同一天里同时出现两件事：AI 编码的单价在往下掉（Copilot Fusion 成本仅为三分之一，排名第一），但合规和平台风险在往上抬（加州 2027 起对 SaaS 征税、Anything 关停 AI app builder、HCP Terraform 遭未授权访问）。"
