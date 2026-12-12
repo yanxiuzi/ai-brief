@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "独立开发者情报站 2026-12-13：309 个“欧洲 SaaS”里 84% 走非欧盟 CDN",
+    "one_liner": "今天值得看的三件事：欧洲主权 SaaS 抽查中 84% 走非欧盟 CDN（这是卖点，也是风险点）；GitLab 19.2+ 的 Issue 页面源码里藏着给 AI 的指令；OpenAI 据报 11 月大幅未达收入目标。"
+  },
+  {
     "date": "2026-12-11",
     "title": "独立开发者情报站 · 2026-12-11",
     "one_liner": "今天信息量最大的三条：围绕 Claude 订阅额度和 token 省钱的中间层工具集体上架 Product Hunt；Rocket Money 因取消订阅要用户走 15 屏被判 2750 万美元和解；GitLab 向所有实例推送了一次提示注入（prompt injection），在 HN 拿到 311 分。"
