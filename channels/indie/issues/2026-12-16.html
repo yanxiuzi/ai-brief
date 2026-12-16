@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-16</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-16</h1><div class="date">2026-12-16 周三</div><div class="one-liner">Stripe 数据表明 SaaS 中位收入自 10 月起逐月下滑；编码 agent 被新型攻击盯上；桌面 Computer Use 免费卷到三家同时释放红利</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>Stripe 数据：SaaS 中位收入自 10 月起已连续多月下滑</h3><p>一篇基于 Stripe 数据的分析（mackgrenfell.com/writing/saas-growth-2026）指出，SaaS 公司的中位收入自今年 10 月起一直在逐月下降。HN 上讨论很少，但结论指向一个直白的事实：大盘在缩，不再只是“增速放缓”。</p><div class="meta"><b>对你的价值</b>：如果你在做订阅制产品，别再拿“行业平均增速”作为规划目标。现在需要逐月盯住净收入留存、流失率和提价后的转化，再决定是否扩张投放；同时检查定价页是否缺少更高价位的产品或按用量计费方案。</div><div class="src">来源：https://mackgrenfell.com/writing/saas-growth-2026</div></div><h2>工具与栈</h2><div class="item"><h3>GitHub Copilot Fusion：排名第一的编码 agent，成本只有三分之一，每次尝试少用约 41% 能源</h3><p>GitHub 称 Copilot Fusion 会在编码任务的每一轮自动选择模型、工作流和推理强度，在 Artificial Analysis 的编码 agent 指数上排名第一，成本约为主流方案的三分之一。它与 Microsoft AI for Good Lab 的联合分析显示，在 Terminal-Bench 4.1 上，每次尝试的能耗估计比第二名少 41%。</p><div class="meta"><b>对你的价值</b>：这意味着“固定只用一个旗舰模型”不再是性价比最高的做法。你可以借鉴它的思路：按照任务难度动态分配推理强度，简单改动走便宜模型，重构或调试再交给最贵的模型，从而压掉大部分无必要的 token 成本。</div><div class="src">来源：https://blog.github.com/ai-and-ml/github-copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</div></div><h2>增长与渠道</h2><div class="item"><h3>Ask HN：同事“vibe”出来的工具，你会在日常里用它吗？</h3><p>一位 HN 用户观察到一个普遍现象：内部工具的 demo 很多，每个 demo 都以“这是下载地址”收尾；但大家都在做工具，却几乎没有人使用别人做的工具。帖子问：这是否只是自己的错觉？</p><div class="meta"><b>对你的价值</b>：这个现象对一人公司是利好消息：构建成本已经降到接近于零，真正的稀缺资源是“被人用”。把时间从写功能转移到三件事上：是不是解决了一个具体到可以直接说出口的重复动作、有没有一条明确的获取路径、有没有人在两周后主动回来使用。否则你只是在制造另一个没有被使用的 demo。</div><div class="src">来源：https://news.ycombinator.com/item?id=50908326</div></div><h2>踩坑与风险</h2><div class="item"><h3>新型攻击专门针对编码 agent：通过篡改配置文件来下毒</h3><p>TechCrunch 报道了一种新的网络攻击，目标直接指向编码 agent。它的传播方式是在目标设备上修改配置文件；AI agent 每次开始会话都会读取这些文件，因此恶意指令会在每次会话中自动生效。</p><div class="meta"><b>对你的价值</b>：如果你每天用 agent 写代码，项目里的 CLAUDE.md、.cursorrules、agent 配置和 MCP 配置都应视为可执行输入。至少要做到：把这类文件纳入代码评审和 git diff 审查、禁止 agent 自行改写自己的配置文件、不要整份接受别人仓库的 dotfile。</div><div class="src">来源：https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</div></div><div class="actions"><h2>今天就能做</h2><ul><li>今天就用 Stripe 后台或自己的数据库计算一遍最近 3 个月的月度净收入和流失，对照“SaaS 中位收入自 10 月起逐月下滑”的结论，判断是否需要提价或增加按用量计费方案。</li><li>把项目里的 agent 配置文件（CLAUDE.md、.cursorrules、MCP 配置）列入代码评审和 diff 检查，禁止 agent 自行修改这些文件，避免 agent 每次开始会话时都加载被篡改的配置。</li><li>在你的 AI 功能上加一层按用户统计的 token 与成本日志，找出成本最高的三条调用路径，并用便宜的模型替换简单任务；同时把“数据存哪、是否用于训练”写进官网和隐私政策。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
