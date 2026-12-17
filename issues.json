@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "AI 情报站｜腾讯混元发布 Hy Image3.5、DeepSeek 12 月已 6 次异常、Lutnick 国会力挺黄仁勋",
+    "one_liner": "国内方面，DeepSeek 一天两次中断、混元上新图像模型 Hy Image3.5、字节 Seedance 2.6 落地，阿里开始按席位卖千问办公；国外方面，Anthropic 千 Agent 实验证明删掉 80% 提示词反而更省 token，OpenAI 的 Skydive 被微信强制退出，而黄仁勋的存亡问题已经摆到"
+  },
+  {
     "date": "2026-12-13",
     "title": "AI 情报站｜Kimi K3.1 Pro 适配昇腾超节点、黄仁勋闭门作证激怒美议员、GPT-6.3 Astra 单任务成本降到三分之一",
     "one_liner": "国内算力与大模型正在深度配套（Kimi×昇腾），英伟达因芯片出口与财报延迟陷入国会风暴，OpenAI 用成本更低的 Astra 抢市场，却同时被曝 11 月营收未达标；开源权重下载实名登记（TRACE Act）成为新的合规变量。"
