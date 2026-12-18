@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>职场信号站 1219 每日简报</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">职场信号站</div><h1>职场信号站 1219 每日简报</h1><div class="date">2026-12-19 周六</div><div class="one-liner">周五到周六之间最值得注意的信号是：CockroachDB 新版转闭源、中国游戏市场增速回落到 5.88% 且“发行成了稀缺品”、OpenAI 自己的研究员说不清 AI 工具做了什么（正确率刚过半）、FTC 与 DOJ 把反向收购式挖人纳入反垄断审查——一句话，别只押“会用 AI”，要押“能说清 AI 干了什么、能证明它有效、能扛住合规与安全”。</div></div>
+<div class="body"><h2>行业冷暖</h2><div class="item"><h3>CockroachDB 新版转闭源，开源基础设施的“免费午餐”又少一份</h3><p>Cockroach Labs 宣布新版本将转向闭源（Hacker News 首页 143 分、96 条评论）。对已经用 CockroachDB 的团队来说，后续新版本不再能直接拿源码，迁移、许可与支持成本需要提前评估。</p><div class="meta"><b>对你的价值</b>：如果你简历上写着 CockroachDB，或公司的技术栈依赖它，先查清楚当前版本和许可条款；面试时能说出“我评估过开源数据库的许可风险并准备了替代方案”，比只背 API 更有价值。它也提醒你：做技术选型时，任何开源基础设施都要预留替代路径。</div><div class="src">来源：Hacker News 首页《New versions of CockroachDB are going to be closed source》（cockroachlabs.com 博客）</div></div><h2>技能与岗位</h2><div class="item"><h3>OpenAI 内部测验：94 名研究员答 540 题，说不清“AI 做了什么”，正确率刚过半</h3><p>OpenAI 邀请 94 名研究人员回答共计 540 道选择题，考察他们是否清楚自家 AI 编程工具 Codex 在近期某次工作中做了什么。结果显示，很多人说不清 AI 做了什么，甚至包括他们自己认为最重要的决定；即便只统计他们尝试作答的题目，正确率也只刚过半。</p><div class="meta"><b>对你的价值</b>：这是今天最实用的一条信息：能看懂并复述 AI 的决策过程，正在从前加分项变成岗位基本要求。以后写周报、提 PR 时，顺手记录“AI 改了哪几处、为什么、我怎么验证”，这既能保护自己，也是面试素材。</div><div class="src">来源：IT 之家《AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半》（引路透社）</div></div><h2>求职方法</h2><div class="item"><h3>把项目做成“可评测的作品”，而不是一堆功能截图</h3><p>GitHub 官方指南演示如何用 evals 改进日常使用的 Copilot 技能；Stack Overflow 则系统讲解机器学习评测方法。</p><div class="meta"><b>对你的价值</b>：面试时，“我把准确率从 X 提升到 Y，方法是……”远比“我精通某某框架”有效。哪怕是个人项目，也附一张自己设计的评测表和失败案例，这是目前区分“真正会用 AI”和“只是用 AI”最有效的材料。</div><div class="src">来源：The GitHub Blog、Stack Overflow Blog</div></div><h2>趋势与政策</h2><div class="item"><h3>FTC 与 DOJ 定调：反向收购式挖人也要过反垄断审查</h3><p>美国联邦贸易委员会（FTC）与司法部（DOJ）发布政策声明，指这类“既买人又买技术”的 reverse acquihires 交易仍需申报并接受反垄断审查。</p><div class="meta"><b>对你的价值</b>：影响两条职业路径：加入可能“被大厂收编”的 AI 初创，期权兑现路径和时点会变慢、变复杂；大厂“买团队”式招聘会更谨慎，常规招聘渠道的岗位可能回流。谈 offer 时务必问清股权与交易结构。</div><div class="src">来源：The Verge《FTC and DOJ say that reverse acquihires need to go through antitrust review》</div></div><div class="actions"><h2>今天就能做</h2><ul><li>挑一件你手上的重复性工作，写 20 条测试样例，做一次“改前/改后”通过率对比，存成两页文档——这就是你今天能拿到的最硬 AI 能力证明。</li><li>翻出你项目或公司正在用的开源基础设施清单，逐个查许可证和新版本策略，标出两项有闭源或收费风险的，写出替代方案并记进简历。</li><li>面试前准备一个“我否决了 AI 建议、并用什么方法验证”的完整实例；同时查清目标公司近期是否有反向收购式交易，谈 offer 时直接问股权与交易结构。</li></ul></div></div>
+<div class="foot">由「职场信号站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
