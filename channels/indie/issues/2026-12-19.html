@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-19｜SaaS 中位收入逐月收缩，Redis 确认签名密钥被劫持</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-19｜SaaS 中位收入逐月收缩，Redis 确认签名密钥被劫持</h1><div class="date">2026-12-19 周六</div><div class="one-liner">大盘在缩、搜索流量被 AI 摘要截流、供应链安全连环爆；今天能做的是查自家真实数字、给 AI 功能补一套 evals、清一遍账号与依赖权限。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>Stripe 数据：SaaS 收入中位数自 10 月起月月下滑</h3><p>HN 上被反复提交的分析（mackgrenfell.com《The SaaS apocalypse started in October》与另一条标题为“Stripe data: median SaaS revenue has shrunk every month since October”的提交）称，SaaS 收入中位数自 10 月以来每个月都在缩小。该文章本月两次被提交到 HN，讨论热度都很低（分别 2 分和 5 分、0 评论）。</p><div class="meta"><b>对你的价值</b>：如果你的定价和增长假设建立在“行业整体在涨”上，现在得重算：总量在缩，抢份额比等风来更现实。先拆自己近 3 个月的新增付费数、客单价、试用转付费率，判断是行业性下滑还是自身产品问题，别在下降通道里加投放。</div><div class="src">来源：Hacker News / mackgrenfell.com</div></div><h2>工具与栈</h2><div class="item"><h3>单张 RTX 3090 跑 95B 模型，107.9 tok/s</h3><p>Show HN 项目 chonk.cpp 称，在单张 RTX 3090 上跑 Mistral 5 Nano（95B）达到 107.9 tok/s，HN 上拿下 163 分、63 条评论。</p><div class="meta"><b>对你的价值</b>：自托管推理的成本门槛还在往下降。想判断值不值，先统计自己每天的真实 token 量：低频后台任务用一张消费级显卡就能做成本封顶，比按量付费的云 API 更容易算清毛利。原文没给量化与显存占用配置，别把跑分直接当生产方案。</div><div class="src">来源：Hacker News（Show HN）</div></div><h2>增长与渠道</h2><div class="item"><h3>State of CMS 2026：92% 建站开发者已在用 AI</h3><p>由挪威网页设计师 Bernt Roalkvam 组织的 State of CMS 2026 调查，11 月 2 日上线、12 月 2 日截止，收到 291 份回答，显示 92% 的网页开发者现在使用 AI；数据以 CC BY 4.0 发布，原始 CSV 和 JSON 放在 GitHub 上。</p><div class="meta"><b>对你的价值</b>：291 份样本不能当行业基准，但方向清楚：落地页、文案、SEO 内容对手几乎都是 AI 批量产的，“内容量大”已经拉不开差距，差异化要往数据、集成、独家渠道上走。原始数据可下载，可以用它做一篇你自己的对比分析内容——既蹭了话题，又有数据支撑。</div><div class="src">来源：OSCHINA（State of CMS 2026）</div></div><h2>踩坑与风险</h2><div class="item"><h3>Redis 确认 GitHub 入侵：账号被劫持，影响包签名密钥</h3><p>Redis 确认一起与 GitHub 相关的入侵事件：被劫持的账号影响了包的签名密钥，该贴在 HN 上取得 129 分、43 条评论。同期 GitHub 也发布了 5 月安全事件的复盘，公开根因与影响范围及后续整改。</p><div class="meta"><b>对你的价值</b>：签名密钥泄露受累的不只是这家公司，而是所有使用官方包的上下游。今天就做两件事：检查 CI 里有没有钉死版本和校验和，检查 GitHub 与云账号是否开了 2FA、token 是否最小权限。同日另一条 TechCrunch 报道里，AdvancedMD 因“安全问题”把 6.5 万医疗服务提供方在用的系统下线、第二天仍未恢复——对 B 端产品来说，安全事件约等于业务全停。</div><div class="src">来源：Hacker News / The GitHub Blog / TechCrunch</div></div><div class="actions"><h2>今天就能做</h2><ul><li>拉出近 3 个月的新增付费、客单价、试用转付费率，对照 SaaS 中位收入连续下滑的说法，判断是行业问题还是自己的问题；顺手算出免费试用每月被薅掉多少钱。</li><li>给 AI 功能建一套固定 evals：20~50 个真实任务 + 判定标准 + 每任务成本记录，之后换模型、改 prompt 只看这套分数和成本，不看榜单。</li><li>做一次权限与依赖自检：GitHub/云账号 2FA、CI 里的 token 与版本固定、开源依赖的许可与可迁移性，以及是否有任何环节默认依赖“能随时切换账号或自托管”。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
