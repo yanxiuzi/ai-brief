@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站 · 2026-12-21｜收入中位数连月缩水，泄露与攻击同时加速</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站 · 2026-12-21｜收入中位数连月缩水，泄露与攻击同时加速</h1><div class="date">2026-12-21 周一</div><div class="one-liner">Stripe 数据说 SaaS 收入中位数自 10 月起逐月缩水，同一天 HN 上热度最高的是「AI 对话标题被实时泄露」——一人公司这周该做两件事：核对现金流，检查权限。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>Stripe 数据：SaaS 收入中位数自 10 月起逐月缩水</h3><p>HN 上两次被提交的一篇文章《The SaaS apocalypse started in October》和《Stripe data: median SaaS revenue has shrunk every month since October》都论证同一件事：按 Stripe 数据，SaaS 收入中位数自 10 月以来每个月都在下降。两次提交分数为 2 分和 5 分，几乎没讨论。</p><div class="meta"><b>对你的价值</b>：如果你的增长模型默认「明年也会自然增长」，这条要核对。把你近三个月的 MRR 拆成新增、降级、流失三块，看是获客变贵还是存量降级；如果主要靠新客补缺口，先把年付折扣和存量升级放在新增投放前面。注意这是单一来源、未公开样本与统计方式的数据，别当行业结论。</div><div class="src">来源：HN / mackgrenfell.com — https://mackgrenfell.com/writing/saas-growth-2026</div></div><h2>工具与栈</h2><div class="item"><h3>Bun 1.5 发布，这次没有用 Rust 重写</h3><p>OSCHINA 报道：12 月 18 日，已隶属 Anthropic 的 Bun 团队（Jarred、Dylan、Alistair、Ciro、Sosuke 等核心成员）发布 Bun 1.5，团队给出的答案不是「用 Go 或 Rust 重写」，而是继续在同一条路线上优化。</p><div class="meta"><b>对你的价值</b>：一人公司维护全栈 JS 项目，runtime 是少数能直接省掉一层运维成本的选择。要试 Bun 1.5，别只看 benchmark，要验证三件事：你们的 ORM/数据库驱动兼容性、Docker 基础镜像能否替换、CI 是否支持；建议先在一个非关键服务跑两周再考虑迁移。</div><div class="src">来源：OSCHINA — https://www.oschina.net/news/504408/bun-v1-5</div></div><h2>增长与渠道</h2><div class="item"><h3>年末 HN 的两个免费曝光位：2027 预测贴与 Show HN</h3><p>HN 当天出现 Ask HN《What are your predictions for 2027?》，发帖要求写得很明确：多用列表、每条只放一个预测；同一天还有一个 Show HN《A web browser for going down rabbit holes》。</p><div class="meta"><b>对你的价值</b>：年末这类帖子是低成本曝光窗口，成本只有一段诚实判断。做法：用列表格式回预测贴，每条一个与你细分直接相关的判断、正文不带产品链接，把线索留在个人主页；Show HN 则必须靠一个 10 秒能玩明白的入口，纯介绍页面没戏。</div><div class="src">来源：HN — https://news.ycombinator.com/item?id=50977627 ；https://news.ycombinator.com/item?id=50975131</div></div><h2>踩坑与风险</h2><div class="item"><h3>一篇 writeup：拿到所有人 Gemini 会话标题的实时流</h3><p>HN 首页帖《I got a live feed of everyone&#x27;s Gemini chat titles》（290 分、90 条评论）描述了一个能实时看到其他用户 Gemini 对话标题的来源。</p><div class="meta"><b>对你的价值</b>：今天就检查：你产品里所有能被别人看到的 ID——会话 ID、分享链接、导出地址、Webhook 路径——是否除了「不可猜测」，还做了归属校验。AI 产品的会话标题会直接暴露客户的业务词汇，做 B2B 时这一条会被客户的安全评审直接卡掉。</div><div class="src">来源：HN — https://paul.koeck.dev/writeups/gemini-chat-titles</div></div><div class="actions"><h2>今天就能做</h2><ul><li>今天就做安全自查：列出所有能靠 ID 直接访问的资源（会话标题、分享页、导出文件、Webhook），用无痕窗口逐个验证是否越权，顺手轮换一次 API key。</li><li>给收款加冗余：在主通道之外接一条备用方式（国际卡或一次性 license），把扣款失败通知和重试流程走通，别让订阅静默降级。</li><li>年末花两小时：用列表格式在 Ask HN 的 2027 预测贴回一条与你细分相关的判断（正文不带链接），同时给自己的 AI 功能建一个 10 到 30 条的最小评测集，下次换模型前先跑一遍。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
