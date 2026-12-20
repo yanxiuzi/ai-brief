@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 情报站｜梁文锋回应 DeepSeek 缓存 72 小时、英伟达拟与云厂商做 GPU 租赁收入分成、华为盘古昇腾算子开源最高加速 3.5 倍</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">AI 情报站</div><h1>AI 情报站｜梁文锋回应 DeepSeek 缓存 72 小时、英伟达拟与云厂商做 GPU 租赁收入分成、华为盘古昇腾算子开源最高加速 3.5 倍</h1><div class="date">2026-12-21 周一</div><div class="one-liner">国内方面，DeepSeek 的缓存策略、字节 Seedance 2.6 的更新、华为盘古开源算子这三条值得重点查看；国外方面，参议院通过新芯片出口管制、Anthropic 封堵用 Claude 做预训练、OpenAI 称攻克 BSD 秩猜想，三条线各自牵动算力成本与合规边界。</div></div>
+<div class="body"><h2>头条要闻</h2><div class="item"><h3>梁文锋回应 DeepSeek 缓存为何保留 72 小时：“打工人也要过周末”</h3><p>钛媒体报道，梁文锋公开解释 DeepSeek 提示缓存保留 72 小时这一设定，理由是“打工人也要过周末”，报道同时提及他把幻方量化的挣钱秘密“开源”了。这条内容的看点在于：大厂如何把推理成本、缓存 TTL 和真实使用节奏绑在一起设计。</p><div class="meta"><b>对你的价值</b>：做成本优化的团队应该关注这里的因果关系：缓存 TTL 定成 72 小时，命中率会与人的作息相关，因此批处理、周度重复任务应主动安排到更容易命中缓存的时段，不要只盯着单价对比。</div><div class="src">来源：钛媒体</div></div><h2>模型与产品</h2><div class="item"><h3>字节 Seedance 2.6 首发上线 LibTV：不再主打画质，重点展示“演技”，连“忍住不哭”都能演出来</h3><p>爱范儿报道，Seedance 2.6 在 LibTV 首发上线，评测称其重点不是视觉特效，而是人物表演与情绪理解，“忍住不哭”这类细节也能演出来，总结为“戏还得靠懂人来拍”。</p><div class="meta"><b>对你的价值</b>：做短剧、口播、剧情类短视频的人可以直接实测情绪表演和人物一致性；视频模型的主要竞争点正在从画质转向“懂人”，选题和提示词写法也要跟着变。</div><div class="src">来源：爱范儿</div></div><h2>工具与玩法</h2><div class="item"><h3>五个重度用户实测 WorkBuddy、千问办公、豆包工作：谁更懂打工人</h3><p>钛媒体做了五位重度用户的产品观察，横向比较 WorkBuddy、千问办公、豆包工作三款办公型 AI 产品，从实际使用者的角度记录各自适合的场景。</p><div class="meta"><b>对你的价值</b>：选办公型 Agent 时，不要再只看发布会演示效果。先列出自己每周重复的 3 件事，用同一批真实材料跑一遍这三款产品，再看哪款能接进你现有的文档和审批流程。</div><div class="src">来源：钛媒体</div></div><h2>变现机会</h2><div class="item"><h3>告别按 token 算账：AI 生意正转向按结果成交</h3><p>钛媒体报道，AI 商业化正在从按 token 计费转向按结果成交，争夺的不只是调用量，更是在企业智能体工作流里拿到长期固定的位置。</p><div class="meta"><b>对你的价值</b>：如果你在卖 AI 工具或服务，客户会越来越倾向于按完成的工作量付费；要提前保留证据链，包括执行日志、成功率和节省的工时，否则“按结果”会变成只有对方说了算。</div><div class="src">来源：钛媒体</div></div><div class="actions"><h2>今天就能做</h2><ul><li>对照自己业务里最耗钱的那段推理，测算“缓存命中率×请求时段”的实际节省，并据此重排批处理与周度重复任务的时间。</li><li>用三款办公 Agent 跑同一批真实任务单，不要只看演示效果；同时给已上线的自动化流程增加目标校验和人工中断点，防止 Agent 中途偏离任务。</li><li>把 2027 年规划里的“用 Claude/闭源模型做预训练数据”的部分过一遍合规，准备一套开源模型替代方案；安全方向的服务商，可关注前沿模型面向防御侧成本价供给的政策进展。</li></ul></div></div>
+<div class="foot">由「AI 情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
