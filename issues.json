@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "AI 情报站｜DeepSeek 首次向普通用户收费不是包月、黄仁勋发年终信道歉、Claude Opus 5.6 智能指数 65 分登顶",
+    "one_liner": "深夜双雄开火：OpenAI 的 GPT-Ada 只给企业通道（除非上亿美元），Anthropic 的 Claude Opus 5.6 抢回智能榜第一却因安全护栏被开发者集体抗议；国内这边 DeepSeek 要开始收个人用户的钱、首周 110 万亿 Token 登顶 OpenRouter，Kimi 首款 Flash 模型"
+  },
+  {
     "date": "2026-12-22",
     "title": "AI 情报站｜黄仁勋向全体员工致歉承诺赢回信任、Claude 5.6 上线同时封禁 AI 研究、DeepSeek 被曝首次向普通用户收费",
     "one_liner": "英伟达正同时陷入芯片出口丑闻与 CEO 短暂离职后回归的信任风波，美国众议院以 331-0 通过三项芯片出口管制法案并送交特朗普；模型侧 Anthropic 发布 Opus 5.6/Sonnet 5.6，却把 AI 预训练研究列为禁区，OpenAI 把 GPT-Ada 只开放给 Voyager 合作方；国内 DeepS"
