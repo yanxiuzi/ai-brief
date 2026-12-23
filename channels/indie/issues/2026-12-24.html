@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站｜2026-12-24：把「旧版本安全补丁」做成付费订阅，这是本周最值得借鉴的收款方式</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站｜2026-12-24：把「旧版本安全补丁」做成付费订阅，这是本周最值得借鉴的收款方式</h1><div class="date">2026-12-24 周四</div><div class="one-liner">JetBrains 把停止更新的旧版本安全补丁做成 Kotlin LTS 付费订阅；Friend 的 AI 挂坠涨到每月 999 美元；Cloudflare 12 月的攻击响应电话暴增 3000%——今天有三条与你收入直接相关：卖维护、定价格、防被打。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>JetBrains 把「停止维护的旧版本」做成付费订阅：Kotlin LTS 上线</h3><p>12 月 23 日 Kotlin 官方博客宣布推出 Kotlin 长期安全支持（Long-Term Security Support，简称 Kotlin LTS），这是一项付费订阅服务。订阅后，团队可以继续使用现有 Kotlin 技术栈，包括较旧版本及生态库，同时获得有针对性的安全修复；形式是定向的安全向后移植（backport）补丁，并通过订阅者渠道发放。</p><div class="meta"><b>对你的价值</b>：这是把「维护」而不是「新功能」直接变成可收费价值的模板：老客户最怕的是升级风险和没人修复的安全漏洞，而不是缺少新功能。一人公司可以拿自己的开源库或老版本 SaaS 试用：免费档停止更新，付费档承诺在 X 个月内提供 CVE 级补丁的 backport，按团队或按环境报价，这类费用客户最难削减。</div><div class="src">来源：OSCHINA｜https://www.oschina.net/news/504500/kotlin-lang-long-term-security-support</div></div><h2>工具与栈</h2><div class="item"><h3>MateOne v0.2.0：一个入口跑 30 款编程 CLI，本机自动脱敏，前后端同仓开源</h3><p>MateOne v0.2.0 发布。素材描述的现实痛点是：电脑上同时安装 Claude Code、Codex、Kimi Code、Gemini CLI、Aider 的人，会遇到切换工具就要切换终端和配置、上下文各自独立、没有官方订阅时 CLI 无法直接连接本地 Ollama 或自己的 Key、往云端发送代码时担心 .env、Token 或内网地址被带出去，团队还想统一做权限、审批和费用统计。MateOne 用任意模型驱动 30 款编程 CLI，在本机自动脱敏，前后端同仓开源。</p><div class="meta"><b>对你的价值</b>：有两个可以立刻使用的价值点：一是作为你日常多 CLI 的聚合层，把上下文和权限统一；二是「本机自动脱敏」这件事本身就是一个可以出售的产品方向——愿意为它付钱的人，恰恰是最担心代码上行的大团队。你和团队共用同一套模型和审批流程，比学习新工具更有吸引力。</div><div class="src">来源：OSCHINA｜https://www.oschina.net/news/504489</div></div><h2>增长与渠道</h2><div class="item"><h3>免费 PDF 刊物仍能进入 HN 前页：Paged Out 第 10 期拿到 101 分</h3><p>Paged Out 第 10 期以免费 PDF 形式发布，在 Hacker News 拿到 101 points、10 条评论，同一天 Lobsters 也收录了它；同一天另一篇纯技术长文《Reverse-engineering a tiny 1980s chip that plays Christmas tunes》拿到 109 points、29 条评论。</p><div class="meta"><b>对你的价值</b>：不要被「内容已死」的说法误导：免费、可下载、排版完整的 PDF 刊物，以及细节足够多的技术长文，仍然是最容易进入极客圈的内容形态，而 HN、Lobsters 上的读者正是你会付费的用户。可执行的一点：把你要写给用户看的东西整理成一份排版完整的 PDF 刊物或专题文档，发布到 HN 或 Lobsters，而不是只发推文；形式上的区别就是分发量上的差别。</div><div class="src">来源：Hacker News｜https://pagedout.institute/download/PagedOut_010.pdf</div></div><h2>踩坑与风险</h2><div class="item"><h3>Cloudflare：12 月网络攻击响应电话暴增 3000%</h3><p>TechCrunch 12 月 23 日报道，Cloudflare 称 12 月网络攻击响应电话增长 3000%；AI 驱动的攻击工具让包括国家级在内的攻击者加速行动，利用被忽视的安全弱点。同一天，Palo Alto Networks 宣布收购 Terra Security，明确表示要在 AI 攻击者利用漏洞前修补漏洞。</p><div class="meta"><b>对你的价值</b>：一个人做产品，安全预算会被自然地推迟。但这个数字说明的是批量自动化扫描，与是否会被针对性盯上无关：你的 SaaS 控制台、Webhook、API key、对象存储桶都会在列。今天就可以做的低成本动作：把所有后台管理入口改为经过一层网关或零信任访问，不直接暴露在公网；打开账单告警（防被当肉鸡刷 token）；给不用的旧域名和测试环境下线。</div><div class="src">来源：TechCrunch｜https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</div></div><div class="actions"><h2>今天就能做</h2><ul><li>给一个已经停止功能更新的老项目增加维护订阅档：免费版不再提供新功能，付费档承诺 12 个月内提供 CVE 级安全补丁的 backport；先写一封邮件，问 10 个老客户是否愿意按团队付费，在写代码前先拿到 3 个「愿意」。</li><li>今天做一次暴露面体检：扫一遍 git 历史和本机文件中的 .env、API key、内网地址（可用 Snugward 这类工具），清理已经泄露的密钥；给自托管服务器安排一次内核补丁和重启窗口；把 agent 生成代码的执行环境按 Firecracker 或 GVisor 的取舍重新测试冷启动时间和隔离强度。</li><li>做一次渠道风险盘点：数清你有多少收入或线索依赖搜索类技术问答入口；本周内把至少一个渠道换成你可以控制的分发方式（邮件列表、免费 PDF 刊物、Show HN），并照 Product Hunt 的「X 设备的 Y 场景」句式写 10 行产品想法，挑最窄的一行在 7 天内做出原型。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
