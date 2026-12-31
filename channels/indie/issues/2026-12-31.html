@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立开发者情报站｜12月31日：Gemini Flash 今天翻倍涨价，你的毛利表改了吗</title>
+<style>
+  :root { --ink:#1b1f24; --sub:#5b6472; --line:#e6e8ec; --brand:#0f62fe; --bg:#f5f6f8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif; }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 14px 64px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .hero { padding:30px 30px 22px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#fbfcff,#fff); }
+  .brand { color:var(--brand); font-weight:700; letter-spacing:.06em; font-size:13px; }
+  h1 { font-size:26px; line-height:1.35; margin:10px 0 6px; }
+  .date { color:var(--sub); font-size:13px; }
+  .one-liner { margin:16px 0 0; padding:12px 14px; background:#f2f6ff; border-left:3px solid var(--brand);
+    border-radius:0 8px 8px 0; color:#26303d; font-size:15px; }
+  .body { padding:8px 30px 26px; }
+  h2 { font-size:18px; margin:28px 0 12px; padding-left:10px; border-left:4px solid var(--brand); }
+  .item { border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:12px 0; }
+  .item h3 { font-size:16px; margin:0 0 8px; }
+  .item p { margin:0 0 10px; color:#2c343d; }
+  .meta { font-size:13px; color:var(--sub); }
+  .meta b { color:#0b7a3b; font-weight:600; }
+  .src { font-size:12px; color:#8b93a1; margin-top:6px; word-break:break-all; }
+  .actions { margin:26px 0 0; padding:18px 20px; background:#f0fbf5; border:1px solid #cdeadb; border-radius:12px; }
+  .actions h2 { border:0; padding:0; margin:0 0 10px; font-size:16px; color:#0b7a3b; }
+  .actions li { margin:6px 0; }
+  .foot { padding:18px 30px 26px; color:#8b93a1; font-size:12px; border-top:1px solid var(--line); }
+  .mock { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:99px;
+    background:#fff4e5; color:#b25e00; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<div class="hero"><div class="brand">独立开发者情报站</div><h1>独立开发者情报站｜12月31日：Gemini Flash 今天翻倍涨价，你的毛利表改了吗</h1><div class="date">2026-12-31 周四</div><div class="one-liner">跨年夜最大的一颗雷是 Google 的价目表：Gemini 3.8 Flash 与 3.6 Flash 的付费 API 从明天起全线翻倍，同时 Notion 用一句描述就能建工具、Firecrawl 把 250M 人的搜索塞进了 ChatGPT 和 Claude——中间层的生意同时被上游挤、被平台吞。</div></div>
+<div class="body"><h2>产品与收入</h2><div class="item"><h3>Gemini Flash API 1 月 1 日起涨价 100%，缓存、Batch、Priority、TTS 全部翻倍</h3><p>HN 讨论贴指出：Gemini 3.8 Flash 与 3.6 Flash 的付费 API 价格从 1 月 1 日起上调 100%，输入从每百万 token 0.75 美元涨到 1.50 美元，输出从 3.75 美元涨到 7.50 美元；Caching、Batch 和 Priority 同步翻倍，Gemini 3.8 TTS 模型也一样。涨价日期早就在定价页上挂了几个月。</p><div class="meta"><b>对你的价值</b>：如果你的产品用 Flash 做主力推理，明天起每一次调用成本直接 ×2。今天就把账单拆成「输入/输出/缓存命中」三段，算出新毛利，决定是提价、换模型，还是把缓存命中率和 Batch 用起来。</div><div class="src">来源：Hacker News https://news.ycombinator.com/item?id=51130664</div></div><h2>工具与栈</h2><div class="item"><h3>Picgrep：给图片用的 ripgrep，支持 OCR 与 CLIP 语义过滤</h3><p>Show HN 项目 Picgrep 把 ripgrep 式的查询语法搬到了图片上，支持类似 cat{2} on sofa -dog 这样的组合表达式，并内置 OCR 与 CLIP 做语义检索，目前在 HN 拿到 71 分。仓库已开在 GitHub 上。</p><div class="meta"><b>对你的价值</b>：本地图片检索、素材库管理、电商图库去重这类小众产品，过去要自己拼 OCR + 向量库；现在有一个 CLI 参考实现可读可改。想做「本地先跑、隐私不外传」的图片工具，这是现成起点。</div><div class="src">来源：Show HN https://github.com/sunmodza/picgrep</div></div><h2>增长与渠道</h2><div class="item"><h3>Firecrawl People Search：在 ChatGPT 和 Claude 里直接搜 250M+ 人</h3><p>Product Hunt 今日上榜的 Firecrawl People Search 主打「直接在 ChatGPT 和 Claude 中搜索 250M+ 人物信息」。它没有让你装一个新的独立 App，而是把数据能力挂进了用户已经在用的聊天框。</p><div class="meta"><b>对你的价值</b>：用户的搜索入口正在从浏览器地址栏搬进聊天框。你的获客路径要开始考虑「被 Agent 调用」：把产品做成工具、API、MCP 服务或 Claude/ChatGPT 里的扩展，比再做一个落地页更接近 2027 年的流量入口。</div><div class="src">来源：Product Hunt https://www.producthunt.com/products/extract-by-firecrawl</div></div><h2>踩坑与风险</h2><div class="item"><h3>加州立法：不给图片打 AI 标记的免费 AI 工具被禁</h3><p>Reclaim The Net 报道并登上 HN（128 分）称，加州已经立法禁止不提供图片 AI 标记的免费 AI 工具。这把「AI 内容溯源」从最佳实践变成了合规硬要求。</p><div class="meta"><b>对你的价值</b>：如果你的产品能让用户生成或编辑图片、且面向美国用户，标记能力（元数据/水印/内容凭证）要做成默认开启，而不是隐藏在设置里。现在补上比上线后再赶便宜得多，也可能反过来变成付费版的一个卖点。</div><div class="src">来源：Hacker News https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</div></div><div class="actions"><h2>今天就能做</h2><ul><li>今天就把 Gemini Flash 的调用账单按「输入/输出/缓存命中/Batch」拆一遍，按新价目表（输入 1.50 美元、输出 7.50 美元每百万 token）重算毛利率，明确是提价、换模型还是上缓存与批量。</li><li>检查你的产品有多少功能可以被「一句话在别人的平台里复刻」——尤其是建在 Notion 之类的平台上的部分，把护城河挪到数据、跨工具流程或合规能力上。</li><li>补齐两个门禁：图片类功能默认开启 AI 标记；任何自动生成的代码在交付前必须跑过一次调用校验或测试，同时把文档与 API 改造成机器能读、能被 Agent 直接调用的形态。</li></ul></div></div>
+<div class="foot">由「独立开发者情报站」自动生成 · 内容仅供参考，不构成投资、法律或医疗建议。</div>
+</div>
+</div>
+</body>
+</html>
