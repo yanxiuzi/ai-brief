@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "AI 情报站｜阿里 Qwen-Audio-4 语音合成登顶全球第一但不再开源、SpaceX 被曝蒸馏 Claude 训 Grok、NVIDIA 已投 100+ ",
+    "one_liner": "12月31日：阿里新一代语音模型登顶全球第一却不再开源，SpaceX 因蒸馏 Claude 被断供，国产具身智能一天内三家用模型和量产数据抢跑。"
+  },
+  {
     "date": "2026-12-23",
     "title": "AI 情报站｜DeepSeek 首次向普通用户收费不是包月、黄仁勋发年终信道歉、Claude Opus 5.6 智能指数 65 分登顶",
     "one_liner": "深夜双雄开火：OpenAI 的 GPT-Ada 只给企业通道（除非上亿美元），Anthropic 的 Claude Opus 5.6 抢回智能榜第一却因安全护栏被开发者集体抗议；国内这边 DeepSeek 要开始收个人用户的钱、首周 110 万亿 Token 登顶 OpenRouter，Kimi 首款 Flash 模型"
