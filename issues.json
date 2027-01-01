@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "AI 情报站｜腾讯全员信「重启创业」、Kimi K3.2 Flash 1M 上下文仅 2 元/百万 token、马斯克推 Grok 5 并炮轰《纽约时报》",
+    "one_liner": "跨年夜到元旦：腾讯把全部业务推上 AI 前线，月之暗面补上 Flash 小模型并与 DeepSeek 价格拉平，SpaceX 放出 Grok 5；同时 Codex、Plaud、Anthropic 三起数据外泄，提醒你先把隐私和成本账算清楚。"
+  },
+  {
     "date": "2026-12-31",
     "title": "AI 情报站｜阿里 Qwen-Audio-4 语音合成登顶全球第一但不再开源、SpaceX 被曝蒸馏 Claude 训 Grok、NVIDIA 已投 100+ ",
     "one_liner": "12月31日：阿里新一代语音模型登顶全球第一却不再开源，SpaceX 因蒸馏 Claude 被断供，国产具身智能一天内三家用模型和量产数据抢跑。"
